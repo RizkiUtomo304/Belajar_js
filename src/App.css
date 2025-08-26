@@ -1,0 +1,17 @@
+h1 {
+  color: blue;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  background-color: tomato;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkred;
+}
